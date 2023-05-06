@@ -30,7 +30,7 @@ QModManager ships with an old version of BepInEx, so installing QModManager on t
 
 ## I've installed this with Vortex and it doesn't work!
 
-At the moment, the Vortex extension for Subnautica: Below Zero does not understand how to install BepInEx or BepInEx mods. An update is coming soon, please be patient.
+At the moment, the Vortex extension for Subnautica: Below Zero does not understand how to install BepInEx or BepInEx plugins. An update is coming soon, please be patient.
 
 ## On Steam, I see the console window briefly but it suddenly closes and mods don't work!
 

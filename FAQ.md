@@ -20,6 +20,14 @@ If you close the console window it will also close the game, so we advise agains
 
 If you would like to disable the console window entirely, you can do this easily with [Configuration Manager](https://www.nexusmods.com/subnautica/mods/1112). In-game, press F5. then enable `Advanced settings`. Click the heading `BepInEx`, and then under the heading `Logging.Console` simply uncheck the `Enabled` setting. You will need to restart Subnautica for this change to take effect.
 
+## After I installed this alongside QModManager, the game crashed on launch!
+
+Some legacy QModManager mods require the legacy BepInEx configuration to function correctly. Please ensure you rename `[game dir]\BepInEx\config\BepInEx.legacy.cfg` to `[game dir]\BepInEx\config\BepInEx.cfg` when using this pack with QModManager.
+
+## I installed QModManager after this and now some of my BepInEx plugins stopped working!
+
+QModManager ships with an old version of BepInEx, so installing QModManager on top of it will downgrade your BepInEx version. Some BepInEx plugins require the latest BepInEx version to function, so to fix this issue, just reinstall BepInEx.
+
 ## I've installed this with Vortex and it doesn't work!
 
 At the moment, the Vortex extension for Subnautica: Below Zero does not understand how to install BepInEx or BepInEx mods. An update is coming soon, please be patient.

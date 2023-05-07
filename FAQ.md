@@ -55,4 +55,4 @@ Mods operate under the assumption that the game is in a specific state, has spec
 
 ## I have a problem that isn't described above!
 
-Feel free to post a comment on [the Posts tab on Nexus Mods](https://www.nexusmods.com/subnauticabelowzero/mods/344?tab=posts) describing your issue, and I'll try to help you out.
+Feel free to post a comment on [the Posts tab on Nexus Mods](https://www.nexusmods.com/subnauticabelowzero/mods/344?tab=posts) describing your issue, and I'll try to help you out. But if you're just going to ask a question that could have been answered by [reading the instructions](https://github.com/toebeann/BepInEx.SubnauticaZero#readme) or this FAQ, there's a good chance you'll get a snarky response.

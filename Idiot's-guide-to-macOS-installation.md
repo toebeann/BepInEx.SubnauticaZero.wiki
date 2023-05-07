@@ -93,7 +93,7 @@ At this time, the best way to install the BepInEx Pack for Subnautica: Below Zer
    
 At this point, assuming the game opens as normal, you're done! BepInEx is installed! You won't see any indication in-game that BepInEx is running, so it is suggested to install a simple plugin such as [Configuration Manager](https://www.nexusmods.com/subnautica/mods/1112) to check it's all working:
 
-1. Download the latest version of [Configuration Manager](https://www.nexusmods.com/subnautica/mods/1112).
+1. Download the latest version of [Configuration Manager](https://www.nexusmods.com/subnautica/mods/1112). Don't worry that this plugin link directs you to a mod page for SN1, it works for BZ.
    
 1. Drag the contents of the archive into the `BepInEx` folder so that the `.dll` and `.xml` files are in the `BepInEx\plugins` folder. It should look like this when done correctly:
    

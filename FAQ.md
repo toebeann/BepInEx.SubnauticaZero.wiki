@@ -34,7 +34,7 @@ At the moment, the Vortex extension for Subnautica: Below Zero does not understa
 
 ## On Steam, I see the console window briefly but it suddenly closes and mods don't work!
 
-The TL;DR for this is to restart Steam and/or your PC until the problem goes away. For details, read on:
+**The TL;DR for this is to restart Steam and/or your PC until the problem goes away**. For details, read on:
 
 There is a rare bug that sometimes happens where Steam fails to inject the Steam DRM into the game. The game realises it is meant to have the Steam DRM there, so it relaunches itself to try to fix it. When it does this, it detaches BepInEx from the game process (which is why you see the console open and then close itself), and so BepInEx is now no longer running and neither are the mods.
 

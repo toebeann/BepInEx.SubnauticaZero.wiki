@@ -4,7 +4,9 @@
 
 However, **mods made for QModManager (hereafter _QMods_) do _not_ automatically work with BepInEx** - you still need QModManager installed and working to use them. BepInEx loads QModManager, and then QModManager loads QMods. That's how it has always been since QModManager v4.0 released. The only thing that has changed is that QModManager has been deprecated and will no longer receive updates.
 
-However, as QModManager still works on Subnautica: Below Zero, it is currently possible to run all working QMods and BepInEx plugins side-by-side. If an update is released for Subnautica: Below Zero which is incompatible with QModManager, such as the Living Large update which was released for Subnautica in December 2022, QModManager and QMods will no longer function on the latest version of the game, and as QModManager has been deprecated, it will never be updated.
+However, as QModManager still works on Subnautica: Below Zero, it is currently possible to run all working QMods and BepInEx plugins side-by-side.
+
+If an update is released for Subnautica: Below Zero which is incompatible with QModManager (for example the Living Large update for Subnautica which was released in December 2022), then QModManager and QMods will no longer function, and since QModManager has been deprecated, it will never be updated.
 
 ## What if they release another update to Subnautica: Below Zero which breaks compatibility with BepInEx? Won't we end up in the same situation?
 

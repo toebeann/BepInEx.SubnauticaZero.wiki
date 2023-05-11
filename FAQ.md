@@ -1,6 +1,6 @@
 ## What is this?
 
-BepInEx is a general purpose framework for Unity modding. This is a BepInEx pack for Subnautica, preconfigured and ready to use.
+BepInEx is a general purpose framework for Unity modding. This is a BepInEx pack for Subnautica: Below Zero, preconfigured and ready to use.
 
 ## Is it compatible with QModManager?
 

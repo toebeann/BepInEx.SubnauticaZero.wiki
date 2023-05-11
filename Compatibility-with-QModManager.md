@@ -1,8 +1,8 @@
 ## Is BepInEx compatible with QModManager?
 
-**BepInEx is _fully_ compatible with QModManager.** In fact, QModManager _requires_ BepInEx.
+**BepInEx itself is _fully_ compatible with QModManager.** In fact, QModManager _requires_ BepInEx.
 
-Mods made for QModManager (hereafter _QMods_) do _**not**_ automatically work with BepInEx - you still need QModManager installed and working. BepInEx loads QModManager, and then QModManager loads QMods. That's how it has always been since QModManager v4.0 released. The only thing that has changed is that QModManager has been deprecated and will no longer receive updates.
+However, **mods made for QModManager (hereafter _QMods_) do _not_ automatically work with BepInEx** - you still need QModManager installed and working to use them. BepInEx loads QModManager, and then QModManager loads QMods. That's how it has always been since QModManager v4.0 released. The only thing that has changed is that QModManager has been deprecated and will no longer receive updates.
 
 However, as QModManager still works on Subnautica: Below Zero, it is currently possible to run all working QMods and BepInEx plugins side-by-side.
 

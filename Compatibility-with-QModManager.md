@@ -8,7 +8,7 @@ As QModManager still works on Subnautica: Below Zero, it is currently possible t
 
 However, if an update is released for Subnautica: Below Zero which is incompatible with QModManager (for example the Living Large update for Subnautica which was released in December 2022), then QModManager and QMods will no longer function, and since QModManager has been deprecated, it will never be updated.
 
-## What if they release another update to Subnautica: Below Zero which breaks compatibility with BepInEx? Won't we end up in the same situation?
+## What if they release an update to Subnautica: Below Zero which breaks compatibility with BepInEx? Won't we end up in the same situation?
 
 The major difference between BepInEx and QModManager is that BepInEx itself does not interact with or depend on the game assemblies to function, while QModManager does. This means that QModManager has been extremely brittle and prone to breaking whenever the game updates. BepInEx v5 only relies on the Unity game engine to function and is compatible with every version of Unity since Unity 5 (released in 2015), so it is extremely unlikely to stop working if the game updates.
 

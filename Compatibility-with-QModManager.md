@@ -24,4 +24,4 @@ Some BepInEx plugins might stop working when the game is updated if they rely on
 
 These factors are part of the reason why the community is moving away from QModManager, why it has been deprecated, and why we believe BepInEx is the right mod loader for the future of Subnautica: Below Zero.
 
-The main thing that could throw a spanner in the works is if the devs decide to begin compiling the game with IL2CPP. This would require the community to migrate to BepInEx 6, which has support for modding Unity IL2CPP games but is currently in prerelease and not yet recommended for games which do not require IL2CPP support.
+The main thing that could throw a spanner in the works is if the devs decide to begin compiling the game with IL2CPP. This would require the community to migrate to BepInEx 6, which has support for modding Unity IL2CPP games but is currently in prerelease and not yet recommended for games which do not require it.

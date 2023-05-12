@@ -6,6 +6,10 @@ BepInEx is a general purpose framework for Unity modding. This is a BepInEx pack
 
 Yes! See the [Compatibility with QModManager](Compatibility-with-QModManager) page for more information.
 
+## Can BepInEx load QMods _without_ QModManager?
+
+No.
+
 ## Where can I find mods made for BepInEx?
 
 You can find some under the `Requirements` section of [the Description tab on the Nexus Mods mod page](https://www.nexusmods.com/subnauticabelowzero/mods/344?tab=description), under the heading `Mods requiring this file`. More will be coming soon, please be patient.

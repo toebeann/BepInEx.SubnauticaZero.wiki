@@ -4,7 +4,7 @@ BepInEx is a general purpose framework for Unity modding. This is a BepInEx pack
 
 ## Is it compatible with QModManager?
 
-Yes! See the [Compatibility with QModManager](Compatibility-with-QModManager) page for more information.
+Yes! Please see the [Compatibility with QModManager](Compatibility-with-QModManager) page for more information.
 
 ## Can BepInEx load QMods _without_ QModManager?
 

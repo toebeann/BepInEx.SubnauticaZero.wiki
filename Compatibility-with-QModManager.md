@@ -20,4 +20,4 @@ The major difference between BepInEx and QModManager is that BepInEx itself does
 
 Some BepInEx plugins might stop working when the game is updated if they rely on game code which has been changed by the update, but those which do not will be unaffected. BepInEx plugins which are affected will need to be updated - just as they would if they were a QMod - but unaffected plugins and BepInEx itself will continue to function without any update required.
 
-These factors are a large part of the reason why the community is moving away from QModManager, why it has been deprecated, and why we believe BepInEx is the right mod loader for the future of Subnautica: Below Zero.
+These factors are part of the reason why the community is moving away from QModManager, why it has been deprecated, and why we believe BepInEx is the right mod loader for the future of Subnautica: Below Zero.

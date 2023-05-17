@@ -1,4 +1,4 @@
-First make sure you have BepInEx successfully installed and working. Follow [the idiot's guide to macOS installation](https://github.com/toebeann/BepInEx.SubnauticaZero/wiki/Idiot's-guide-to-macOS-installation) if you are unsure!
+First make sure you have BepInEx successfully installed and working. Follow [the idiot's guide to macOS installation](Idiot's-guide-to-macOS-installation) if you are unsure!
 
 Once you have BepInEx installed and running, follow these steps to get QModManager for Subnautica: Below Zero to work on macOS:
 

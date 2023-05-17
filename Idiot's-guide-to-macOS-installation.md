@@ -12,7 +12,7 @@ This is because QModManager overwrites this pack's files with an old version of 
 
 If you do overwrite files when you install QModManager, you will need to reinstall this pack for some BepInEx plugins to work.
 
-Additionally, make sure you follow the instructions on the page [Getting QModManager to work on macOS](Getting-QModManager-to-work-on-macOS) after following this guide.
+You will also need to follow the instructions on the page [Getting QModManager to work on macOS](Getting-QModManager-to-work-on-macOS) after following this guide to get QModManager to work on macOS.
 
 ***
 

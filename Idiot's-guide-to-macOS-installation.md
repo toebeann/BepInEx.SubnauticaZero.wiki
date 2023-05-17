@@ -6,6 +6,12 @@ If you run into any unexpected issues while following this guide, please feel fr
 
 ***
 
+**IMPORTANT NOTE**: If you later install QModManager, please make sure to choose **NOT** to overwrite any files when you do.
+
+This is because QModManager overwrites this pack's files with an old version of BepInEx, and many BepInEx plugins require the latest version. QModManager is compatible with this pack's version of BepInEx.
+
+If you do overwrite files when you install QModManager, you will need to reinstall this pack for some BepInEx plugins to work.
+
 At this time, the best way to install the BepInEx Pack for Subnautica: Below Zero on macOS is by following these instructions:
 
 1. Download the `unix` version of the BepInEx Pack for Subnautica: Below Zero. You can get this either [from the Files tab on Nexus Mods](https://www.nexusmods.com/subnauticabelowzero/mods/344?tab=files), or [here on GitHub](https://github.com/toebeann/BepInEx.SubnauticaZero/releases/latest), whichever you prefer.

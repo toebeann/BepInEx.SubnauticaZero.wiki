@@ -24,15 +24,15 @@ Make sure you have BepInEx v5.4.21-payload.1.3.1 or newer successfully installed
    
    ![image](https://github.com/toebeann/BepInEx.SubnauticaZero/assets/45315526/623d5954-3945-4968-ad71-2307181ff685)
   
-1. Select both the `patchers` and `plugins` folders from the downloaded archive's `BepInEx` folder, then copy and paste them into the game's `BepInEx` folder - it is important to copy, not move! When asked, choose to `Merge` folders.
+1. Select both the `patchers` and `plugins` folders from the downloaded QModManager archive's `BepInEx` folder, then copy and paste them into the game's `BepInEx` folder - it is important to copy, not move! When asked, choose to `Merge` folders.
    
    ![image](https://github.com/toebeann/BepInEx.SubnauticaZero/assets/45315526/40c7a50b-1185-47e0-a064-0dc690993d60)
 
-1. In the downloaded archive, navigate into the `BepInEx/core` folder. Select both the `0Harmony12.dll` and `0Harmony109.dll` files, then drag them onto the game's `BepInEx/core` folder.
+1. In the downloaded QModManager archive, navigate into the `BepInEx/core` folder. Select both the `0Harmony12.dll` and `0Harmony109.dll` files, then drag them onto the game's `BepInEx/core` folder.
    
    ![image](https://github.com/toebeann/BepInEx.SubnauticaZero/assets/45315526/85674926-52ad-4f30-bd5e-dff9d9ebcde8)
    
-    You can now close the downloaded archive.
+    You can now close the downloaded QModManager archive.
 
 1. Navigate into the game's `BepInEx/config` folder.
    

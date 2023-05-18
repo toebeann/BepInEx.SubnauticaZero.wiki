@@ -1,0 +1,57 @@
+**This guide was written for macOS Monterey. The instructions below should still work for other versions of macOS, but there may be some slight differences.**
+
+***
+
+## Prerequisites
+
+First make sure you have BepInEx successfully installed and working. Follow [the idiot's guide to macOS installation](Idiot's-guide-to-macOS-installation) if you are unsure!
+
+Once you have BepInEx installed and running, follow these steps to get QModManager for Subnautica: Below Zero to work on macOS.
+
+## Installation
+
+1. [Download the latest version of QModManager for Subnautica: Below Zero](https://www.nexusmods.com/subnauticabelowzero/mods/1?tab=files).
+
+2. In Steam, find Subnautica: Below Zero in your game library, then right-click it and choose `Manage` -> `Browse local files`.
+   
+   ![image](https://github.com/toebeann/BepInEx.SubnauticaZero/assets/45315526/a5c38661-21b8-4cbb-9f6f-4ae3afb4323a)
+
+3. Navigate into the `BepInEx` folder
+   
+   ![image](https://github.com/toebeann/BepInEx.SubnauticaZero/assets/45315526/4f58680d-6b3e-45f8-b9e6-b7221906b9a4)
+   
+4. Open the downloaded QModManager archive and navigate into the `BepInEx` folder.
+   
+   ![image](https://github.com/toebeann/BepInEx.SubnauticaZero/assets/45315526/623d5954-3945-4968-ad71-2307181ff685)
+  
+5. Select both the `patchers` and `plugins` folders from the downloaded archive's `BepInEx` folder, then copy and paste them into the game's `BepInEx` folder - it is important to copy, not move! When asked, choose to `Merge` folders.
+   
+   ![image](https://github.com/toebeann/BepInEx.SubnauticaZero/assets/45315526/40c7a50b-1185-47e0-a064-0dc690993d60)
+
+6. In the downloaded archive, navigate into the `BepInEx/core` folder. Select both the `0Harmony12.dll` and `0Harmony109.dll` files, then drag them onto the game's `BepInEx/core` folder.
+   
+   ![image](https://github.com/toebeann/BepInEx.SubnauticaZero/assets/45315526/85674926-52ad-4f30-bd5e-dff9d9ebcde8)
+   
+    You can now close the downloaded archive.
+
+7. Navigate into the game's `BepInEx/config` folder.
+   
+   ![image](https://github.com/toebeann/BepInEx.SubnauticaZero/assets/45315526/d66a7384-4094-48d0-b475-cc42defb7a59)
+
+8. Rename `BepInEx.cfg` to `BepInEx.stable.cfg`
+
+9. Rename `BepInEx.legacy.cfg` to `BepInEx.cfg`
+
+10. At this point, you should be done! Run the game and you should see the Mods tab in the Options menu.
+    
+    ![image](https://github.com/toebeann/BepInEx.SubnauticaZero/assets/45315526/3038e521-0afa-4578-abed-4fba6eedc553)
+    
+    This means QModManager is successfully installed, and you can install mods for QModManager to the QMods folder which should now have been generated in the game folder.
+    
+    In some cases however, you may need to perform these additional steps to get QModManager to work:
+    
+    1. Navigate to the game's `BepInEx/plugins/QModManager` folder
+    2. Rename `QModInstaller.dll` to `QModInstaller.dll.BACKUP`
+    3. Rename `QModInstaller.dll.PATCHED` to `QModInstaller.dll`
+    
+    If you do not see a `QModInstaller.dll.PATCHED` file, this is usually because this operation was performed automatically for you.

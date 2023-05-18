@@ -12,7 +12,7 @@ Once you have BepInEx installed and running, follow these steps to get QModManag
 
 1. [Download the latest version of QModManager for Subnautica: Below Zero](https://www.nexusmods.com/subnauticabelowzero/mods/1?tab=files).
 
-2. In Steam, find Subnautica: Below Zero in your game library, then right-click it and choose `Manage` -> `Browse local files`.
+2. Find Subnautica: Below Zero in your Steam library, then right-click it and choose `Manage` -> `Browse local files`.
    
    ![image](https://github.com/toebeann/BepInEx.SubnauticaZero/assets/45315526/a5c38661-21b8-4cbb-9f6f-4ae3afb4323a)
 

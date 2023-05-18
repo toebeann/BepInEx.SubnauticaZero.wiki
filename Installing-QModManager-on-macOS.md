@@ -46,7 +46,7 @@ Make sure you have the macOS version of BepInEx v5.4.21-payload.1.3.1 or newer s
     
     This means QModManager is successfully installed, and you can install mods for QModManager to the QMods folder which should now have been generated in the game folder.
     
-    In some cases however, you may need to perform these additional steps to get QModManager to work:
+    In some rare cases, you may need to perform these additional steps to get QModManager to work:
     
     1. Navigate to the game's `BepInEx/plugins/QModManager` folder
     2. Rename `QModInstaller.dll` to `QModInstaller.dll.BACKUP`

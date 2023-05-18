@@ -6,7 +6,7 @@ If you run into any unexpected issues while following this guide, please feel fr
 
 ## Prerequisites
 
-Make sure you have the macOS version of BepInEx v5.4.21-payload.1.3.1 or newer successfully installed and working. Follow [the idiot's guide to macOS installation](Idiot's-guide-to-macOS-installation) if you are unsure!
+Make sure you have BepInEx v5.4.21-payload.1.3.1 or newer successfully installed and working. Follow [the idiot's guide to macOS installation](Idiot's-guide-to-macOS-installation) if you are unsure!
 
 ## Installation
 

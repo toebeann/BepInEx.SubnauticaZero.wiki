@@ -46,7 +46,7 @@ Make sure you have BepInEx v5.4.21-payload.1.3.1 or newer successfully installed
    
    ![image](https://github.com/toebeann/BepInEx.SubnauticaZero/assets/45315526/3038e521-0afa-4578-abed-4fba6eedc553)
    
-   This means QModManager is successfully installed, and you can install mods for QModManager to the QMods folder which should now have been generated in the game folder.
+   This means QModManager is successfully installed, and you can install mods for QModManager to the game's `QMods` folder which has been generated.
    
    In some rare cases, you may need to perform these additional steps to get QModManager to work:
    

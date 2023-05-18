@@ -12,7 +12,7 @@ This is because QModManager overwrites this pack's files with an old version of 
 
 If you do overwrite files when you install QModManager, you will need to reinstall this pack for some BepInEx plugins to work.
 
-You will also need to follow the instructions on the [installing QModManager on macOS](Installing-QModManager-on-macOS) page after following this guide to get QModManager to work on macOS.
+It is recommended to follow this guide to get BepInEx working, and then follow the [Installing QModManager on macOS](Installing-QModManager-on-macOS) guide to get QModManager to work on macOS.
 
 ***
 
@@ -27,15 +27,6 @@ At this time, the best way to install the BepInEx Pack for Subnautica: Below Zer
 1. Move the contents of the BepInEx archive you downloaded in step 1 into this folder.
    
    ![image](https://user-images.githubusercontent.com/45315526/215345943-b4b282d6-0471-4aa9-beda-0be647a88ea9.png)
-   
-1. If you aren't using QModManager mods, skip to step 5. Otherwise, follow these steps:
-   
-   1. Open the `BepInEx` folder, and from here open the `config` folder.
-   1. Rename the file `BepInEx.cfg` to `BepInEx.stable.cfg`.
-   1. Rename the file `BepInEx.legacy.cfg` to `BepInEx.cfg`.
-   1. Now navigate back to the game folder which contains `Subnautica.app` and the `BepInEx` folder to continue with this guide.
-   
-   **Note**: Please remember to undo these changes if you later stop using QModManager mods.
    
 1. 1. Hold the `Option` key to reveal the path bar at the bottom of the Finder window:
       
@@ -114,6 +105,10 @@ At this point, assuming the game opens as normal, you're done! BepInEx is instal
    ![image](https://user-images.githubusercontent.com/45315526/215347540-4f26a2a6-1756-4ae6-8809-6fe765d5d0f3.png)
    
 And now you're ready to go wild installing mods. Have fun!
+
+***
+
+If you wish to also use QModManager, you will need to follow the [Installing QModManager on macOS](https://github.com/toebeann/BepInEx.SubnauticaZero/wiki/Installing-QModManager-on-macOS) guide to get QModManager to work on macOS.
 
 ***
 

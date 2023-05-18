@@ -1,5 +1,7 @@
 **This guide was written for macOS Monterey. The instructions below should still work for other versions of macOS, but there may be some slight differences.**
 
+If you run into any unexpected issues while following this guide, please feel free to send me a DM `toebean#0001` on discord explaining the issue and I'll reply when I remember to check my message requests.
+
 ***
 
 ## Prerequisites
@@ -53,3 +55,7 @@ Make sure you have the macOS version of BepInEx v5.4.21-payload.1.3.1 or newer s
     3. Rename `QModInstaller.dll.PATCHED` to `QModInstaller.dll`
     
     If you do not see a `QModInstaller.dll.PATCHED` file, this is usually because this operation was performed automatically for you.
+
+***
+
+If you ran into any unexpected issues while following this guide, please feel free to send me a DM `toebean#0001` on discord explaining the issue and I'll reply when I remember to check my message requests.

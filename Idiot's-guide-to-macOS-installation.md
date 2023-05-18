@@ -96,7 +96,7 @@ At this point, assuming the game opens as normal, you're done! BepInEx is instal
 
 1. Download the latest version of [Configuration Manager](https://www.nexusmods.com/subnautica/mods/1112).
    
-1. Drag the contents of the archive into the `BepInEx` folder so that the `.dll` and `.xml` files are in the `BepInEx\plugins` folder. It should look like this when done correctly:
+1. Drag the contents of the archive into the `BepInEx` folder so that the `.dll` and `.xml` files are in the `BepInEx/plugins` folder. It should look like this when done correctly:
    
    ![image](https://user-images.githubusercontent.com/45315526/215347502-6167b59a-e28f-4d78-8818-60b49e6d0229.png)
    

@@ -4,7 +4,7 @@
 
 ## Prerequisites
 
-First make sure you BepInEx v5.4.21-payload.1.3.1 or newer successfully installed and working. Follow [the idiot's guide to macOS installation](Idiot's-guide-to-macOS-installation) if you are unsure!
+First make sure you have the macOS version of BepInEx v5.4.21-payload.1.3.1 (file should be labelled `unix`) or newer successfully installed and working. Follow [the idiot's guide to macOS installation](Idiot's-guide-to-macOS-installation) if you are unsure!
 
 Once you have BepInEx installed and running, follow these steps to get QModManager for Subnautica: Below Zero to work on macOS.
 

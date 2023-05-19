@@ -31,7 +31,7 @@ Make sure you have BepInEx v5.4.21-payload.1.3.1 or newer successfully installed
 1. In the downloaded QModManager archive, navigate into the `BepInEx/core` folder. Select both the `0Harmony12.dll` and `0Harmony109.dll` files, then drag them onto the game's `BepInEx/core` folder.
    
    ![image](https://github.com/toebeann/BepInEx.SubnauticaZero/assets/45315526/85674926-52ad-4f30-bd5e-dff9d9ebcde8)
-   
+
 1. At this point, you should be done! Run the game and you should see the Mods tab in the Options menu.
    
    ![image](https://github.com/toebeann/BepInEx.SubnauticaZero/assets/45315526/3038e521-0afa-4578-abed-4fba6eedc553)

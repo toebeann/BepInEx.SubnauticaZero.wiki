@@ -1,6 +1,6 @@
 **This guide was written for macOS Monterey. The instructions below should still work for other versions of macOS, but there may be some slight differences.**
 
-Note that while the images refer to Subnautica, this is just because I am too lazy to take Below Zero screenshots. Just pretend that the screenshots refer to Below Zero.
+Note that while the images refer to Subnautica, this is just because I am too lazy to take new screenshots. Just pretend that the screenshots refer to Subnautica: Below Zero.
 
 If you run into any unexpected issues while following this guide, please feel free to send me a DM `toebean#0001` on discord explaining the issue and I'll reply when I remember to check my message requests.
 

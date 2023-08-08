@@ -108,4 +108,4 @@ If you wish to also use QModManager, you will need to follow the [Installing QMo
 
 ***
 
-If you ran into any unexpected issues while following this guide, please feel free to send me a DM `toebean#0001` on discord explaining the issue and I'll reply when I remember to check my message requests.
+If you ran into any unexpected issues while following this guide, please feel free to send a DM on discord to `toebean` explaining the issue and I'll reply when I remember to check my message requests.

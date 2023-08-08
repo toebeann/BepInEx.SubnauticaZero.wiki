@@ -10,9 +10,11 @@ If you run into any unexpected issues while following this guide, please feel fr
 
 ***
 
-At this time, the best way to install the BepInEx Pack for Subnautica: Below Zero on macOS is by following these instructions:
+## Prerequisites
 
-1. Buy the game on Steam. Unfortunately, the only way to run the game with mods on macOS is to own the game on Steam. The Epic Games Launcher and other vendors are not currently supported for modding Subnautica: Below Zero on macOS.
+You must own Subnautica: Below Zero on Steam to install mods. The Epic Games Launcher and other vendors are not currently supported on macOS.
+
+## Installation
 
 1. Download Tobey's BepInEx Pack for Subnautica: Below Zero. You can get this either [from the Files tab on Nexus Mods](https://www.nexusmods.com/subnauticabelowzero/mods/344?tab=files), or [here on GitHub](https://github.com/toebeann/BepInEx.SubnauticaZero/releases/latest), whichever you prefer.
    

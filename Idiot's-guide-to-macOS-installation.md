@@ -12,7 +12,7 @@ If you run into any unexpected issues while following this guide, please feel fr
 
 ## Prerequisites
 
-You must own Subnautica: Below Zero on Steam to install mods. The Epic Games Launcher and other vendors are not currently supported on macOS.
+- You must own Subnautica: Below Zero on Steam to install mods. Other vendors are not currently supported on macOS.
 
 ## Installation
 

@@ -1,6 +1,6 @@
 **This guide was written for macOS Monterey. The instructions below should still work for other versions of macOS, but there may be some slight differences.**
 
-If you run into any unexpected issues while following this guide, please feel free to send me a DM `toebean#0001` on discord explaining the issue and I'll reply when I remember to check my message requests.
+If you run into any unexpected issues while following this guide, please feel free to send a DM on discord to `toebean` explaining the issue and I'll reply when I remember to check my message requests.
 
 ***
 
@@ -48,4 +48,4 @@ Make sure you have BepInEx v5.4.21-payload.1.3.1 or newer successfully installed
 
 ***
 
-If you ran into any unexpected issues while following this guide, please feel free to send me a DM `toebean#0001` on discord explaining the issue and I'll reply when I remember to check my message requests.
+If you ran into any unexpected issues while following this guide, please feel free to send a DM on discord to `toebean` explaining the issue and I'll reply when I remember to check my message requests.

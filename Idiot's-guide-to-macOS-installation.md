@@ -2,7 +2,7 @@
 
 Note that while the images refer to Subnautica, this is just because I am too lazy to take new screenshots. Just pretend that the screenshots refer to Subnautica: Below Zero.
 
-If you run into any unexpected issues while following this guide, please feel free to send me a DM `toebean` on discord explaining the issue and I'll reply when I remember to check my message requests.
+If you run into any unexpected issues while following this guide, please feel free to send me a DM on discord to `toebean` explaining the issue and I'll reply when I remember to check my message requests.
 
 ***
 

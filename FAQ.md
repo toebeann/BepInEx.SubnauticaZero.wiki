@@ -49,7 +49,7 @@ You can confirm if this is what is happening by navigating to the `[game dir]\Be
 [Warning: Unity Log] Couldn't initialize Steamworks
 ```
 
-At this time, the only known fix for the issue is to restart Steam and/or your PC until the problem goes away. Most of the time you only need to restart once, but if you're unlucky it sometimes requires multiple reboots. The root cause of the issue seems to be a bug with Steam itself.
+At this time, the only known fix for the issue is to restart Steam and/or your PC until the problem goes away. Most of the time you only need to restart once, but if you're unlucky it sometimes requires multiple reboots. The root cause of the issue seems to be a glitch between Steam and the game, and is out of our control.
 
 ## I'm running a pirated copy of the game and it doesn't work with BepInEx installed!
 

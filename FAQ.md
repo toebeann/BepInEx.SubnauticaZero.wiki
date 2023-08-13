@@ -22,7 +22,11 @@ This was added to this installation of BepInEx as an easy way for Windows users 
 
 If you close the console window it will also close the game, so we advise against it.
 
-If you would like to disable the console window entirely, you can do this easily with [Configuration Manager](https://www.nexusmods.com/subnautica/mods/1112). In-game, press F5. then enable `Advanced settings`. Click the heading `BepInEx`, and then under the heading `Logging.Console` simply uncheck the `Enabled` setting. You will need to restart Subnautica for this change to take effect.
+If you would like to disable the console window entirely, you can do this easily with [Configuration Manager](https://www.nexusmods.com/subnautica/mods/1112). In-game, press F5. then enable `Advanced settings`. Click the heading `BepInEx`, and then under the heading `Logging.Console` simply uncheck the `Enabled` setting. You will need to restart Subnautica for this change to take effect. You can still access the log output from tile `[game dir]\BepInEx\LogOutput.log`.
+
+## I can't access the Steam overlay with BepInEx installed!
+
+Some users have reported inconsistent ability to access the in-game Steam overlay while the BepInEx console window is enabled. If you are having this issue, try disabling the console window following the instructions above.
 
 ## I installed QModManager after this and now some of my BepInEx plugins stopped working!
 

@@ -34,7 +34,7 @@ If you run into any unexpected issues while following this guide, please feel fr
       
       ![image](https://user-images.githubusercontent.com/45315526/215346129-aad0cbf4-842b-4bd0-92b2-afd3febb5846.png)
       
-      **Note**: On older macOS versions, you may not see the option to `Open in Terminal`. In this case, follow these steps:
+      **Note**: On some macOS versions you may not see the option to `Open in Terminal`. In this case, follow these steps:
       
       1. Right-click on the final folder of the path bar and click `Copy "SubnauticaZero" as Pathname`.
       

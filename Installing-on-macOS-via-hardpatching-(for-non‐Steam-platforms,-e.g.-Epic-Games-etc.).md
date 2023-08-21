@@ -144,7 +144,7 @@ QModManager is not supported via this installation method, nor are any mods whic
       
       ![image](https://github.com/toebeann/BepInEx.Subnautica/assets/45315526/199f4e8c-e1de-4010-89c9-30988002a0d9)
       
-      And now ready to go wild installing mods. Have fun!
+      And now you're ready to go wild installing mods. Have fun!
 
 ***
 

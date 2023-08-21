@@ -24,7 +24,7 @@ QModManager is not supported via this installation method, nor are any mods whic
       
       ![image](https://github.com/toebeann/BepInEx.Subnautica/assets/45315526/ba08f822-8cd4-4ac8-9f86-444917119678)
       
-   1. Now, hold the `Option` key to reveal the path bar at the bottom of the Finder window, and right-click on the final folder of the path bar (should be "SubnauticaZero") and click `Open in Terminal` from the menu.
+   1. In the Finder window, hold the `Option` key to reveal the path bar at the bottom of the Finder window, and right-click on the final folder of the path bar (should be "SubnauticaZero") and click `Open in Terminal` from the menu.
       
       ![image](https://github.com/toebeann/BepInEx.Subnautica/assets/45315526/9f570263-094f-4ee8-b082-be7c3b073573)
       

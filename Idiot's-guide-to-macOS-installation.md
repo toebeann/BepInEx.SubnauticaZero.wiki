@@ -6,17 +6,17 @@ If you run into any unexpected issues while following this guide, please feel fr
 
 ***
 
-**IMPORTANT NOTE**: If you wish to also use QModManager, it is _highly_ recommended to follow this guide first to get BepInEx working, and then follow the [Installing QModManager on macOS](Installing-QModManager-on-macOS) guide to get QModManager to work on macOS.
+**IMPORTANT NOTE**: If you wish to also use QModManager, it is _highly_ recommended to follow this guide first to get BepInEx working, and then follow the [Installing QModManager on macOS](Installing-QModManager-on-macOS) guide to get QModManager to work on macOS. Note that QModManager is only available for macOS if you own the game on Steam.
 
 ***
 
-## Prerequisites
+## Epic Games and other non-Steam platforms
 
-- You must own Subnautica: Below Zero on Steam to install mods. Other vendors are not currently supported on macOS.
+[Click here for a full guide on installing Tobey's BepInEx Pack for Subnautica: Below Zero on macOS for non-Steam platforms]
 
-## Installation
+## Steam
 
-1. Download Tobey's BepInEx Pack for Subnautica: Below Zero. You can get this either [from the Files tab on Nexus Mods](https://www.nexusmods.com/subnauticabelowzero/mods/344?tab=files), or [here on GitHub](https://github.com/toebeann/BepInEx.SubnauticaZero/releases/latest), whichever you prefer.
+1. Download [Tobey's BepInEx Pack for Subnautica: Below Zero](https://www.nexusmods.com/subnauticabelowzero/mods/344). You can get this either [from the Files tab on Nexus Mods](https://www.nexusmods.com/subnauticabelowzero/mods/344?tab=files), or [here on GitHub](https://github.com/toebeann/BepInEx.SubnauticaZero/releases/latest), whichever you prefer.
    
 1. Find Subnautica: Below Zero in your Steam library, then right-click it and choose `Manage` -> `Browse local files`.
    
@@ -42,7 +42,7 @@ If you run into any unexpected issues while following this guide, please feel fr
       
       1. In the Terminal window, type the following command, replacing `<PASTE THE PATHNAME HERE>` with the pathname you just copied, and then press enter:
       
-      ```
+      ```sh
       cd "<PASTE THE PATHNAME HERE>"
       ```
       
@@ -54,7 +54,7 @@ If you run into any unexpected issues while following this guide, please feel fr
       
 1. In the Terminal window, paste the following command and then press enter:
    
-   ```
+   ```sh
    chmod u+x run_bepinex.sh
    ```
    
@@ -106,7 +106,7 @@ And now you're ready to go wild installing mods. Have fun!
 
 ***
 
-If you wish to also use QModManager, you will need to follow the [Installing QModManager on macOS](https://github.com/toebeann/BepInEx.SubnauticaZero/wiki/Installing-QModManager-on-macOS) guide to get QModManager to work on macOS.
+If you wish to also use QModManager, you will need to follow the [Installing QModManager on macOS](https://github.com/toebeann/BepInEx.SubnauticaZero/wiki/Installing-QModManager-on-macOS) guide to get QModManager to work on macOS. Note that QModManager is only available for macOS if you own the game on Steam.
 
 ***
 

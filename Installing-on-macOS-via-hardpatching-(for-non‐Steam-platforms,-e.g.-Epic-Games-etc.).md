@@ -110,7 +110,7 @@ QModManager is not supported via this installation method, nor are any mods whic
    
    1. Open this website in a new tab: [https://tobey.me/mods/bepinex/hardpatcher/](https://tobey.me/mods/bepinex/hardpatcher/)
       
-   1. Copy the command under the heading [`maxOS/Linux`](https://tobey.me/mods/bepinex/hardpatcher/#macos-and-linux), paste it into your Terminal window (which MUST be navigated to your Subnautica: Below Zero installation folder), and run it.
+   1. Copy the command under the heading [`macOS/Linux`](https://tobey.me/mods/bepinex/hardpatcher/#macos-and-linux), paste it into your Terminal window (which MUST be navigated to your Subnautica: Below Zero installation folder), and run it.
       
       It will take a while to complete as it needs to download and execute some code I wrote to patch your game. Until it has finished downloading the necessary requirements, you won't see anything happening in the Terminal - just wait. Once it has finished, you should see the line `Hardpatched successfully!` at the end.
       

@@ -6,7 +6,7 @@ If you run into any unexpected issues while following this guide, please feel fr
 
 ***
 
-**IMPORTANT NOTE:** This installation method is a workaround. Currently the best way to use BepInEx and mods for Subnautica: Below Zero on macOS is to own Subnautica: Below Zero on Steam and follow the instructions for Steam installation in [the idiot's guide to macOS installation](Idiot's-guide-to-macOS-installation). However, it is possible to run most of the latest mods by following this guide.
+**IMPORTANT NOTE:** This installation method is a workaround. Currently the best way to use BepInEx and mods for Subnautica: Below Zero on macOS is to own Subnautica: Below Zero on Steam and follow the instructions for Steam installation in [the idiot's guide to macOS installation](Idiot's-guide-to-macOS-installation). However, it is possible to run most of the latest mods on other platforms by following this guide.
 
 QModManager is not supported via this installation method, nor are any mods which require it:
 

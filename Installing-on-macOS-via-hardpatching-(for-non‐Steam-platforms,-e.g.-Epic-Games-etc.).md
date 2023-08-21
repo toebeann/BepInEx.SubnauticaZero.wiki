@@ -14,8 +14,6 @@ QModManager is not supported via this installation method, nor are any mods whic
 
 ***
 
-Please only follow these instructions if you do not own the game via Steam. If you own the game via Steam, it is recommended to instead follow the instructions in [the idiot's guide to macOS installation](Idiot's-guide-to-macOS-installation).
-
 **YOU WILL NEED TO FOLLOW THESE INSTRUCTIONS AGAIN WHENEVER SUBNAUTICA: BELOW ZERO UPDATES, SO YOU SHOULD PROBABLY BOOKMARK THIS PAGE**
 
 1. First, you will need to find the folder where Subnautica: Below Zero is installed in your Terminal.

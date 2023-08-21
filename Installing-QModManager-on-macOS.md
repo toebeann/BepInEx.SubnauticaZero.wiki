@@ -6,6 +6,8 @@ If you run into any unexpected issues while following this guide, please feel fr
 
 ## Prerequisites
 
+- You must own Subnautica: Below Zero on Steam for QModManager to work.
+
 - Make sure you have BepInEx v5.4.21-payload.1.5.1 or newer successfully installed and working. Follow [the idiot's guide to macOS installation](Idiot's-guide-to-macOS-installation) if you are unsure!
 
 ## Installation

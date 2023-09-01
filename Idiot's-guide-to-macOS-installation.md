@@ -26,6 +26,8 @@ If you run into any unexpected issues while following this guide, please feel fr
    
    ![image](https://user-images.githubusercontent.com/45315526/215345943-b4b282d6-0471-4aa9-beda-0be647a88ea9.png)
    
+   **Note**: The contents of the archive may have changed since this screenshot was taken, make sure to move all files and folders from the downloaded archive into the folder, whether they appear in this screenshot or not.
+   
 1. 1. Hold the `Option` key to reveal the path bar at the bottom of the Finder window:
       
       ![image](https://user-images.githubusercontent.com/45315526/215346057-c64b0a42-feff-447b-a965-3bc9b9430a76.png)

@@ -12,7 +12,7 @@ However, if an update is released for Subnautica: Below Zero which is incompatib
 
 - QModManager ships with an old version of BepInEx. If you install QModManager after installing this BepInEx pack, you will be downgrading your version of BepInEx in the process, and some BepInEx plugins will stop working as they require a newer version of BepInEx. To remedy this, simply reinstall BepInEx after installing QModManager. Installing with [Vortex Mod Manager](https://www.nexusmods.com/about/vortex/) should handle this for you.
 
-- On macOS, QModManager will not work at all without this pack, but it requires you to own the game on Steam and can be a bit tricky to install correctly. Follow the [Installing QModManager on macOS](Installing-QModManager-on-macOS) guide and you should be good to go.
+- On macOS, QModManager will not work at all without this pack, but it can be a bit tricky to install correctly. Follow the [Installing QModManager on macOS](Installing-QModManager-on-macOS) guide and you should be good to go.
 
 ## What if they release an update to Subnautica: Below Zero which breaks compatibility with BepInEx? Won't we end up in the same situation?
 

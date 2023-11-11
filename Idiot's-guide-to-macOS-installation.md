@@ -92,7 +92,7 @@ If you don't own the game on Steam, first [follow the instructions to add a non-
       
       ![image](https://user-images.githubusercontent.com/45315526/215345943-b4b282d6-0471-4aa9-beda-0be647a88ea9.png)
       
-      **⚠️** _The contents of the archive may have changed since this screenshot was taken - make sure to move all files and folders from inside the downloaded archive into the folder, whether they appear in this screenshot or not. However, the `run_bepinex.sh` file should **always** be here - **in the same folder as the Subnautica: Below Zero app** - as it is integral to this guide._
+      **ℹ️** _The contents of the archive may have changed since this screenshot was taken - make sure to move all files and folders from inside the downloaded archive into the folder, whether they appear in this screenshot or not. However, the `run_bepinex.sh` file should **always** be here - **in the same folder as the Subnautica: Below Zero app** - as it is integral to this guide._
       
 1. For step two, we need to make the `run_bepinex.sh` file executable, as this shell script is how we will launch the game with mods:
    

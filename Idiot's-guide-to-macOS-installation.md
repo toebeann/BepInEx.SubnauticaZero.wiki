@@ -88,7 +88,7 @@ If you don't own the game on Steam, first [follow the instructions to add a non-
       
    1. Move the contents of the BepInEx archive you downloaded into the folder with your Subnautica: Below Zero app (`SubnauticaZero.app`).
       
-      **⚠️** The contents of the archive are the files and folders _inside_ the outer folder generated when you/Safari unzipped the downloaded archive. You want those _inner_ files and folders (`run_bepinex.sh` etc.) in **the same place as the Subnautica: Below Zero app** like the below screenshot, not the outer folder! Getting this wrong may result in some mods failing to work properly!
+      **⚠️** The contents of the archive are the files and folders _inside_ the outer folder generated when you/Safari unzipped the downloaded archive. You want those _inner_ files and folders (`run_bepinex.sh` etc.) in **the same folder as the Subnautica: Below Zero app** like the below screenshot! Getting this wrong may result in some mods failing to work properly!
       
       ![image](https://user-images.githubusercontent.com/45315526/215345943-b4b282d6-0471-4aa9-beda-0be647a88ea9.png)
       

@@ -12,69 +12,21 @@ If you wish to also use QModManager, it is _highly_ recommended to follow this g
 
 ***
 
-* [Instructions for Epic Games and other non-Steam platforms](#epic-games-and-other-non-steam-platforms)
-  
-* [Instructions for Steam](#steam)
-   
-## Epic Games and other non-Steam platforms
+## Prerequisites
 
-The best way to run BepInEx mods in Subnautica: Below Zero is to launch the game with [Steam](https://store.steampowered.com/about/). Luckily, Steam provides a way to launch non-Steam games!
+If you don't own the game on Steam, you'll need to add it to Steam as a non-Steam game to run BepInEx on macOS. Follow [the guide to add a non-Steam game to Steam](https://github.com/toebeann/gib/wiki/Adding-non%E2%80%90Steam-games-to-Steam) if you're unsure how.
 
-If you own the game on Steam, simply [click here to jump straight to the Steam installation instructions](#steam), otherwise read on.
+**ℹ️** If for whatever reason adding the game to Steam as a non-Steam doesn't work out for you, there is an alternative method to install BepInEx, but it is not well-supported. Please only use it as a last resort. [Click here for a guide and more information](https://github.com/toebeann/BepInEx.Subnautica/wiki/Installing-on-macOS-via-hardpatching-(for-non%E2%80%90Steam-platforms,-e.g.-Epic-Games-etc.)).
 
-**⚠️** Please ignore that the screenshots for this portion of the guide refer to Untitled Goose Game rather than Subnautica: Below Zero - I only have Subnautica: Below Zero on Steam and don't feel like buying it again! Just pretend that the screenshots show Subnautica: Below Zero wherever you see Untitled Goose Game.
+## Automated Installation with gib
 
-1. First, you'll want to open the folder where your Subnautica: Below Zero app (`SubnauticaZero.app`) is located in Finder.
-   
-   Example for Epic Games Launcher:
-   
-   1. Find Subnautica: Below Zero in your Epic Games Launcher library, then right-click it and choose `Manage`.
-      
-      <img width="437" alt="image" src="https://github.com/toebeann/BepInEx.Subnautica/assets/45315526/c0cd2215-fefa-4a8f-85c3-aa01b23e629a">
-      
-   1. On the `Installation` line, there is a folder icon next to the `UNINSTALL` button. Click the folder icon to open the folder where Subnautica: Below Zero is installed in Finder.
-      
-      <img width="710" alt="image" src="https://github.com/toebeann/BepInEx.Subnautica/assets/45315526/9d89d86c-9afa-4865-baa4-f4b475cfbad7">
-      
-   1. Hold the `Option` key to reveal the path bar at the bottom of the Finder window, and make a note of the location where the game is installed. We'll need to know this when we add it to Steam.
+By far the easiest, most foolproof way to get BepInEx working for Subnautica: Below Zero is to to use [gib](https://github.com/toebeann/gib) _(tobey's Guided Installer for BepInEx)_.
 
-      <img width="920" alt="image" src="https://github.com/toebeann/BepInEx.Subnautica/assets/45315526/cd87313e-bc36-4793-ad42-ff112df4f4a8">
-      
-      **ℹ️** _Don't forget that the screenshots in this portion of the guide are using Untitled Goose Game as an example - I only own Subnautica: Below Zero on Steam!_
-      
-      Keep this Finder window open, it'll be useful later.
-      
-   If you don't own Subnautica: Below Zero on Epic Games and are unable to determine how to find your Subnautica: Below Zero installation folder, follow [the guide to locate it by brute force](Locating-Subnautica%3A-Below-Zero's-install-location-on-macOS-(the-brute-force-approach)), then come back to this guide once you have a Finder window open at its location, and make a note of the path.
-   
-1. Next, we need to add Subnautica: Below Zero to [Steam](https://store.steampowered.com/about/) as a non-Steam game, so that we can use Steam to launch Subnautica: Below Zero with mods:
+Simply download [Tobey's BepInEx Pack for Subnautica: Below Zero](https://www.nexusmods.com/subnauticabelowzero/mods/344), then follow the instructions in the [gib README](https://github.com/toebeann/gib#readme) to get BepInEx up and running.
 
-   1. With Steam open, in the menu bar at the top of the screen click `Games` -> `Add a Non-Steam Game to My Library...`
-      
-      <img width="595" alt="image" src="https://github.com/toebeann/BepInEx.Subnautica/assets/45315526/f36d4899-de3a-4b1e-8ae2-6bd0f0db8171">
-      
-   1. In the window that opens up, if Subnautica: Below Zero is in the list, simply tick the box next to it. Otherwise, follow these steps:
-      
-      1. Click Browse at the bottom of the `Add Non-Steam Game` window.
-         
-      1. Navigate to the folder where Subnautica: Below Zero is located which we noted earlier, select the Subnautica: Below Zero app and click `Open`.
-         
-         <img width="800" alt="image" src="https://github.com/toebeann/BepInEx.Subnautica/assets/45315526/773a9cfb-22bb-402b-8fa8-4cf390034c75">
-         
-         **ℹ️** _In the case of Epic Games Launcher, games are usually found in the `Shared` user folder. To navigate to the game, I had to click `Desktop` on the left, then hold the `Option` key and click `Users` in the path bar at the bottom, and from there I could navigate into `Shared` -> `Epic Games` -> `SubnauticaZero` and select the Subnautica: Below Zero app (`SubnauticaZero.app`)._
-         
-   1. With the app selected in the `Add Non-Steam Game` window, click `Add Selected Programs` at the bottom.
-      
-      <img width="700" alt="image" src="https://github.com/toebeann/BepInEx.Subnautica/assets/45315526/b7440fc1-99a4-4284-b60a-75728bf2244c">
-      
-      **ℹ️** _Don't forget that the screenshots in this portion of the guide are using Untitled Goose Game as an example - I only own Subnautica: Below Zero on Steam!_
-      
-With Subnautica: Below Zero added to Steam as a non-Steam game, you can now follow the below guide for Steam to install BepInEx and get mods running - just keep in mind that when the guide below tells you to browse the game folder via the Steam interface, you'll want to instead simply go back to the Finder window we opened earlier from Epic Games Launcher. If you closed it, follow step one above to open it again.
+## Manual Installation
 
-**ℹ️** If you find that launching the game via Steam for whatever reason doesn't work out for you, there is an alternative method to running the game with BepInEx, but it is not well supported and is incompatible with QModManager. Please only use it as a last resort. [Click here for a guide and more information](Installing-on-macOS-via-hardpatching-(for-non‐Steam-platforms,-e.g.-Epic-Games-etc.)).
-
-## Steam
-
-If you don't own the game on Steam, first [follow the instructions to add a non-Steam game to Steam](#epic-games-and-other-non-steam-platforms), then come back and follow these steps.
+If you're a glutton for punishment, follow these instructions to install manually:
 
 1. Step one is to download BepInEx and put the files in your Subnautica: Below Zero installation folder:
    

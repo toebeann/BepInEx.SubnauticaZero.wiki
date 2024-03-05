@@ -18,10 +18,10 @@ You can find some under the `Requirements` section of [the Description tab on th
 
 This BepInEx pack includes [Tobey's Plugin Doctor for BepInEx 5](https://github.com/toebeann/Tobey.PluginDoctor), a utility to help with toubleshooting common problems with BepInEx plugins.
 
-At the present time, it simply prints a report of all found issues in the logs, for you to read over.
+At the present time, it simply prints a report of all found issues in the logs for you to read over.
 
 To access the report, simply load the file `SubnauticaZero/BepInEx/LogOutput.log` in the text-editor of your choice, and search for
-"PLUGIN DOCTOR REPORT" (with Ctrl+F where available).
+"PLUGIN DOCTOR REPORT" (with Ctrl+F where available). You can also see it printed in the console window which opens when you start the game, if you have it enabled on a compatible operating system.
 
 If the advice given is to consult with the developer of the plugin, you should go to wherever you downloaded the plugin from and find a means to contact them there, e.g. the posts or bugs tab on Nexus, the issues or discussions page on GitHub, etc. Failing that you can reach out to the modding community.
 

@@ -25,7 +25,7 @@ To access the report, simply load the file `SubnauticaZero/BepInEx/LogOutput.log
 
 If the report advises you to consult with the developer of the plugin, you should go to wherever you downloaded the plugin from and find a means to contact them there, e.g. the posts or bugs tab on Nexus, the issues or discussions page on GitHub, etc. Failing that you can reach out to the wider modding community (see below).
 
-If the report advises you to consult with the modding community, the best place to start would be the [Subnautica Modding Community discord server](https://discord.gg/UpWuWwq). Head to the #help-and-support channel, describe the problem you need help with, and upload your full log file for the people there to have a look over. Make sure to be patient and polite, as these people are volunteering their free time to help you!
+If the report advises you to consult with the modding community, the best place to start would be the [Subnautica Modding Community discord server](https://discord.gg/UpWuWwq). Head to the `#help-and-support` channel, describe the problem you need help with, and upload your full log file for the people there to have a look over. Make sure to be patient and polite, as these people are volunteering their free time to help you!
 
 ## What's with the weird console window that opens whenever I start the game with BepInEx installed?
 
@@ -74,4 +74,4 @@ Mods operate under the assumption that the game is in a specific state, has spec
 
 Feel free to post a comment on [the Posts tab on Nexus Mods](https://www.nexusmods.com/subnauticabelowzero/mods/344?tab=posts) describing your issue, and I'll try to help you out. But if you're just going to ask a question that could have been answered by [reading the instructions](https://github.com/toebeann/BepInEx.SubnauticaZero#readme) or this FAQ, there's a good chance you'll get a snarky response.
 
-Alternatively, you could reach out to the wider modding community. The best place to start would be the [Subnautica Modding Community discord server](https://discord.gg/UpWuWwq). Head to the #help-and-support channel, describe the problem you need help with, and upload your full log file for the people there to have a look over. Make sure to be patient and polite, as these people are volunteering their free time to help you!
+Alternatively, you could reach out to the wider modding community. The best place to start would be the [Subnautica Modding Community discord server](https://discord.gg/UpWuWwq). Head to the `#help-and-support` channel, describe the problem you need help with, and upload your full log file for the people there to have a look over. Make sure to be patient and polite, as these people are volunteering their free time to help you!

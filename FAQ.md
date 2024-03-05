@@ -14,6 +14,19 @@ No.
 
 You can find some under the `Requirements` section of [the Description tab on the Nexus Mods mod page](https://www.nexusmods.com/subnauticabelowzero/mods/344?tab=description), under the heading `Mods requiring this file`. More will be coming soon, please be patient.
 
+## Some of the BepInEx plugins I installed aren't working!
+
+This BepInEx pack includes Tobey's Plugin Doctor for BepInEx 5, a utility to help with toubleshooting common problems with BepInEx plugins.
+
+At the present time, it simply prints a report of all found issues in the logs, for you to read over.
+
+To access the report, simply load the file `SubnauticaZero/BepInEx/LogOutput.log` in the text-editor of your choice, and search for
+"PLUGIN DOCTOR REPORT" (with Ctrl+F where available).
+
+If the advice given is to consult with the developer of the plugin, you should go to wherever you downloaded the plugin from and find a means to contact them there, e.g. the posts or bugs tab on Nexus, the issues or discussions page on GitHub, etc. Failing that you can reach out to the modding community.
+
+If the advice given is to consult with the modding community, the best place to start would be the [Subnautica Modding discord server](https://discord.gg/UpWuWwq). Head to the #help-and-support channel, describe the problem you need help with, and upload your full log file for the people there to have a look over. Make sure to be patient and polite, as these people are volunteering their free time to help you!
+
 ## What's with the weird console window that opens whenever I start the game with BepInEx installed?
 
 This was added to this installation of BepInEx as an easy way for Windows users to determine whether BepInEx has been installed correctly. We have had a number of users think it isn't working simply because they didn't see any difference in-game after installing BepInEx and nothing else.
@@ -22,7 +35,7 @@ This was added to this installation of BepInEx as an easy way for Windows users 
 
 If you close the console window it will also close the game, so we advise against it.
 
-If you would like to disable the console window entirely, you can do this easily with [Configuration Manager](https://www.nexusmods.com/subnautica/mods/1112). In-game, press F5. then enable `Advanced settings`. Click the heading `BepInEx`, and then under the heading `Logging.Console` simply uncheck the `Enabled` setting. You will need to restart Subnautica for this change to take effect. You can still access the log output from tile `[game dir]\BepInEx\LogOutput.log`.
+If you would like to disable the console window entirely, you can do this easily with [Configuration Manager](https://www.nexusmods.com/subnautica/mods/1112). In-game, press F5. then enable `Advanced settings`. Click the heading `BepInEx`, and then under the heading `Logging.Console` simply uncheck the `Enabled` setting. You will need to restart Subnautica for this change to take effect. You can still access the log output from tile `SubnauticaZero/BepInEx/LogOutput.log`.
 
 ## I can't access the Steam overlay with BepInEx installed!
 
@@ -42,7 +55,7 @@ Please ensure you have the [Subnautica Below Zero Support Vortex extension](http
 
 There is a rare bug that sometimes happens where Steam fails to inject the Steam DRM into the game. The game realises it is meant to have the Steam DRM there, so it relaunches itself to try to fix it. When it does this, it detaches BepInEx from the game process (which is why you see the console open and then close itself), and so BepInEx is now no longer running and neither are the mods.
 
-You can confirm if this is what is happening by navigating to the `[game dir]\BepInEx` folder and opening the file LogOutput.log. If you see these two lines, then you're having this issue:
+You can confirm if this is what is happening by navigating to the `SubnauticaZero/BepInEx` folder and opening the file LogOutput.log. If you see these two lines, then you're having this issue:
 
 ```
 [Warning: Unity Log] Missing Steam DRM
@@ -60,3 +73,5 @@ Mods operate under the assumption that the game is in a specific state, has spec
 ## I have a problem that isn't described above!
 
 Feel free to post a comment on [the Posts tab on Nexus Mods](https://www.nexusmods.com/subnauticabelowzero/mods/344?tab=posts) describing your issue, and I'll try to help you out. But if you're just going to ask a question that could have been answered by [reading the instructions](https://github.com/toebeann/BepInEx.SubnauticaZero#readme) or this FAQ, there's a good chance you'll get a snarky response.
+
+Alternatively, you could reach out to the wider modding community. The best place to start would be the [Subnautica Modding discord server](https://discord.gg/UpWuWwq). Head to the #help-and-support channel, describe the problem you need help with, and upload your full log file for the people there to have a look over. Make sure to be patient and polite, as these people are volunteering their free time to help you!

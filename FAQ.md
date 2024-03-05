@@ -23,7 +23,7 @@ At the present time, it simply prints a report of all found issues in the logs f
 To access the report, simply load the file `SubnauticaZero/BepInEx/LogOutput.log` in the text-editor of your choice, and search for
 "PLUGIN DOCTOR REPORT" (with Ctrl+F where available). You can also see it printed in the console window which opens when you start the game, if you have it enabled on a compatible operating system.
 
-If the report advises you to consult with the developer of the plugin, you should go to wherever you downloaded the plugin from and find a means to contact them there, e.g. the posts or bugs tab on Nexus, the issues or discussions page on GitHub, etc. Failing that you can reach out to the modding community (see below).
+If the report advises you to consult with the developer of the plugin, you should go to wherever you downloaded the plugin from and find a means to contact them there, e.g. the posts or bugs tab on Nexus, the issues or discussions page on GitHub, etc. Failing that you can reach out to the wider modding community (see below).
 
 If the report advises you to consult with the modding community, the best place to start would be the [Subnautica Modding discord server](https://discord.gg/UpWuWwq). Head to the #help-and-support channel, describe the problem you need help with, and upload your full log file for the people there to have a look over. Make sure to be patient and polite, as these people are volunteering their free time to help you!
 

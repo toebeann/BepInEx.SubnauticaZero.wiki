@@ -57,7 +57,7 @@ Please ensure you have the [Subnautica Below Zero Support Vortex extension](http
 
 There is a rare bug that sometimes happens where Steam fails to inject the Steam DRM into the game. The game realises it is meant to have the Steam DRM there, so it relaunches itself to try to fix it. When it does this, it detaches BepInEx from the game process (which is why you see the console open and then close itself), and so BepInEx is now no longer running and neither are the mods.
 
-You can confirm if this is what is happening by navigating to the `SubnauticaZero/BepInEx` folder and opening the file LogOutput.log. If you see these two lines, then you're having this issue:
+You can confirm if this is what is happening by navigating to the `SubnauticaZero/BepInEx` folder and opening the file `LogOutput.log`. If you see these two lines, then you're having this issue:
 
 ```
 [Warning: Unity Log] Missing Steam DRM

@@ -16,7 +16,7 @@ You can find some under the `Requirements` section of [the Description tab on th
 
 ## Some of the BepInEx plugins I installed aren't working!
 
-Issues with BepInEx plugins are usually going to be some manner of installation issue caused by a mod manager, [PEBCAK issue](https://en.wikipedia.org/wiki/User_error), or a bug with the plugin itself.
+Issues with BepInEx plugins are usually going to be either an installation issue caused by a mod manager, some manner of [PEBCAK issue](https://en.wikipedia.org/wiki/User_error), or a bug with the plugin itself.
 
 This BepInEx pack includes [Tobey's Plugin Doctor for BepInEx 5](https://github.com/toebeann/Tobey.PluginDoctor), a utility to help with toubleshooting common problems with BepInEx plugins.
 

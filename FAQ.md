@@ -12,7 +12,7 @@ No.
 
 ## Where can I find mods made for BepInEx?
 
-You can find some under the `Requirements` section of [the Description tab on the Nexus Mods mod page](https://www.nexusmods.com/subnauticabelowzero/mods/344?tab=description), under the heading `Mods requiring this file`. More will be coming soon, please be patient.
+You can find some under the `Requirements` section of [the Description tab on the Nexus Mods mod page](https://www.nexusmods.com/subnauticabelowzero/mods/344?tab=description), under the heading `Mods requiring this file`.
 
 ## Some of the BepInEx plugins I installed aren't working!
 

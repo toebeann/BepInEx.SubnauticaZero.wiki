@@ -1,3 +1,8 @@
+> [!TIP]\
+> All file paths mentioned in this FAQ are relative to your game folder, i.e. `BepInEx/LogOutput.log` = `[game folder]/BepInEx/LogOutput.log`, where `[game folder]` is the path to the folder containing the game's executable (e.g. `SubnauticaZero.exe`).
+> 
+> Steam users can find this folder by right-clicking the game in their Steam library and selecting `Manage` -> `Browse local files`.
+
 ## What is this?
 
 BepInEx is a general purpose framework for Unity modding. This is a BepInEx pack for Subnautica: Below Zero, preconfigured and ready to use.
@@ -14,7 +19,25 @@ No.
 
 You can find some under the `Requirements` section of [the Description tab on the Nexus Mods mod page](https://www.nexusmods.com/subnauticabelowzero/mods/344?tab=description), under the heading `Mods requiring this file`.
 
-## Some of the BepInEx plugins I installed aren't working!
+## Nothing has changed in-game after I installed this!
+
+Aside from the console window opening up on Windows and some Linux systems, **this pack doesn't make any noticeable changes in-game by itself**. This pack simply loads BepInEx plugins and patchers, and it is up to _them_ to make changes to your game!
+
+So, if you haven't yet actually installed any mods, BepInEx is probably working fine. Especially if you see the console window opening up, otherwise you can verify this by checking the `LogOutput.log` file which should have been generated in your `BepInEx` folder.
+
+If BepInEx itself seems to be working, but you have installed mods which aren't working, see the below sections:
+- [BepInEx loads, but none of my mods are working!](#bepinex-loads-but-none-of-my-mods-are-working)
+- [Some of my BepInEx plugins aren't working!](#some-of-my-bepinex-plugins-arent-working)
+
+## BepInEx loads, but none of my mods are working!
+
+First things first, make sure you actually installed the mods to the right place. Refer to the [Installing mods](https://github.com/toebeann/BepInEx.SubnauticaZero#installing-mods) section of the [README](https://github.com/toebeann/BepInEx.SubnauticaZero/blob/main/README.md#installing-mods) for details.
+
+If _none_ of your mods are working, first try restarting your computer. Genuinely, sometimes things just go wonky with computers and a reboot will fix it.
+
+Otherwise, refer to the below section: [Some of my BepInEx plugins aren't working!](#some-of-my-bepinex-plugins-arent-working)
+
+## Some of my BepInEx plugins aren't working!
 
 Issues with BepInEx plugins are usually going to be either an installation issue caused by a mod manager, some manner of [PEBCAK issue](https://en.wikipedia.org/wiki/User_error), or a bug with the plugin itself.
 
@@ -27,7 +50,7 @@ To access the report, simply load the file `SubnauticaZero/BepInEx/LogOutput.log
 
 If the report advises you to consult with the developer of the plugin, you should go to wherever you downloaded the plugin from and find a means to contact them there, e.g. the posts or bugs tab on Nexus, the issues or discussions page on GitHub, etc. Failing that you can reach out to the wider modding community (see below).
 
-If the report advises you to consult with the modding community, I recommend the [Subnautica Modding Community discord server](https://discord.gg/UpWuWwq). Head to the `#help-and-support` channel, describe the problem you need help with, and upload your full log file (found at `SubnauticaZero/BepInEx/LogOutput.log`) for the people there to have a look over. Make sure to be patient and polite, as these people are volunteering their free time to help you!
+If the report advises you to consult with the modding community, I recommend the [Subnautica Modding Community discord server](https://discord.gg/UpWuWwq). Head to the `#help-and-support` channel, describe the problem you need help with, and upload your full log file (found at `Subnautica/BepInEx/LogOutput.log`) for the people there to have a look over. Make sure to be patient and polite, as these people are volunteering their free time to help you!
 
 ## What's with the weird console window that opens whenever I start the game with BepInEx installed?
 

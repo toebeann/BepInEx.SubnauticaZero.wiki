@@ -23,19 +23,46 @@ You can find some under the `Requirements` section of [the Description tab on th
 
 **This pack doesn't make any noticeable changes in-game by itself**. This pack simply loads BepInEx plugins and patchers, and it is up to _them_ to make changes to your game!
 
-So, if you haven't yet actually installed any mods, BepInEx is probably working fine. You can verify this by checking the `LogOutput.log` file which should have been generated in your `BepInEx` folder.
+So, if you haven't yet actually installed any mods, BepInEx is probably working fine. You can verify this by checking the `LogOutput.log` file which should have been generated in your `BepInEx` folder. If you don't have this file, you probably didn't install it correctly, so try again, reading the installation instructions carefully.
 
-If BepInEx itself seems to be working, but you have installed mods which aren't working, see the below sections:
+If you're still having problems, see the below sections as appropriate:
+- [I've installed this with Vortex and it doesn't work!](ive-installed-this-with-vortex-and-it-doesnt-work)
 - [BepInEx loads, but none of my mods are working!](#bepinex-loads-but-none-of-my-mods-are-working)
 - [Some of my BepInEx plugins aren't working!](#some-of-my-bepinex-plugins-arent-working)
+
+## I've installed this with Vortex and it doesn't work!
+
+1. Ensure that Vortex is up-to-date.
+   
+1. Ensure that you have the [Subnautica Below Zero Support Vortex extension](https://www.nexusmods.com/site/mods/203) installed and that it is fully up-to-date.
+   
+1. Restart Vortex.
+   
+1. Reinstall the BepInEx pack and all enabled Subnautica: Below Zero mods with Vortex:
+   1. Go to the Vortex `Mods` tab for Subnautica: Below Zero.
+   1. At the top left select `Enabled` under `Status` to only display mods which are enabled in the list.
+   1. Press `Ctrl+A` to select all mods in the list.
+   1. Click the button labelled `Reinstall` in the bar which appears at the bottom of the list.
+   1. Click `Deploy Mods` at the top to ensure the mods have been deployed.
+
+Make sure to also check any notifications in the 🔔 icon at the top right. If any of them are telling you to do something, you should probably do what they say.
 
 ## BepInEx loads, but none of my mods are working!
 
 First things first, make sure you actually installed the mods to the right place. Refer to the [Installing mods](https://github.com/toebeann/BepInEx.SubnauticaZero#installing-mods) section of the [README](https://github.com/toebeann/BepInEx.SubnauticaZero/blob/main/README.md#installing-mods) for details.
 
-If _none_ of your mods are working, first try restarting your computer. Genuinely, sometimes things just go wonky with computers and a reboot will fix it.
+If you are sure you have everything installed correctly:
 
-Otherwise, refer to the below section: [Some of my BepInEx plugins aren't working!](#some-of-my-bepinex-plugins-arent-working)
+1. Windows users: Make sure you launch the game from Steam, Epic or whatever platform you own it with. Launching via the .exe directly or from a desktop shortcut will not work, unless the shortcut was created by Steam/Epic etc.
+   
+1. If you're not on Windows, or you own the game on Steam and don't get _any_ mods loading in-game when launching via Steam, check the log file found at `BepInEx/LogOutput.log` for the following lines:
+   ```
+   [Warning: Unity Log] Missing Steam DRM
+   [Warning: Unity Log] Couldn't initialize Steamworks
+   ```
+   If you see these lines, the TL;DR fix is to restart Steam and/or your computer until the problem goes away. This is a rare issue which seems to be caused by a glitch between Steam and the game, and is out of our control.
+   
+1. Otherwise, refer to the below section: [Some of my BepInEx plugins aren't working!](#some-of-my-bepinex-plugins-arent-working)
 
 ## Some of my BepInEx plugins aren't working!
 
@@ -78,25 +105,6 @@ Some users have reported inconsistent ability to access the in-game Steam overla
 ## I installed QModManager after this and now some of my BepInEx plugins stopped working!
 
 QModManager ships with an old version of BepInEx, so installing QModManager on top of it will downgrade your BepInEx version, but some BepInEx plugins require the latest BepInEx version to function. Simply reinstall BepInEx to fix this issue.
-
-## I've installed this with Vortex and it doesn't work!
-
-Please ensure you have the [Subnautica Below Zero Support Vortex extension](https://www.nexusmods.com/site/mods/203) installed and that it is fully up-to-date, then reinstall BepInEx and all Subnautica: Below Zero mods.
-
-## On Steam, my mods don't work at all, but BepInEx seems to be generating logs!
-
-First, check the log file found at `BepInEx/LogOutput.log` for the following lines:
-
-```
-[Warning: Unity Log] Missing Steam DRM
-[Warning: Unity Log] Couldn't initialize Steamworks
-```
-
-If you see these lines, then the TL;DR fix is to restart Steam and/or your PC until the problem goes away. For details, read on:
-
-There is a rare bug that sometimes happens where Steam fails to inject the Steam DRM into the game. The game realises it is meant to have the Steam DRM there, so it relaunches itself to try to fix it. When it does this, it detaches BepInEx from the game process, and so BepInEx is now no longer running and neither are the mods.
-
-At this time, the only known fix for the issue is to restart Steam and/or your PC until the problem goes away. Most of the time you only need to restart once, but if you're unlucky it sometimes requires multiple reboots. The root cause of the issue seems to be a glitch between Steam and the game, and is out of our control.
 
 ## I'm running a pirated copy of the game and it doesn't work with BepInEx installed!
 

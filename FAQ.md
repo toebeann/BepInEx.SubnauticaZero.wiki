@@ -82,7 +82,7 @@ If the report advises you to consult with the modding community, I recommend the
 ## What's with the weird console window that opens whenever I start the game with BepInEx installed?
 Old versions of the pack shipped with the console enabled by default, as an easy way for Windows users to determine whether BepInEx has been installed correctly.
 
-However, the console can cause stuttering and latency issues in-game when messages are printed frequently, whether by mods or by the game itself.
+However, the console can cause stuttering and freezing issues in-game when messages are printed frequently, whether by mods or by the game itself.
 
 As such, new versions of the pack will ship with the console disabled by default, and it is recommended that users upgrade to the latest version at their earliest convenience.
 

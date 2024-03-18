@@ -68,16 +68,7 @@ If you are sure you have everything installed correctly:
 
 Issues with BepInEx plugins are usually going to be either an installation issue caused by a mod manager, some manner of [PEBCAK issue](https://en.wikipedia.org/wiki/User_error), or a bug with the plugin itself.
 
-This BepInEx pack includes [Tobey's Plugin Doctor for BepInEx 5](https://github.com/toebeann/Tobey.PluginDoctor), a utility to help with toubleshooting common problems with BepInEx plugins.
-
-It simply prints a report of all found issues in the logs for you to read over, advising you on how to handle them.
-
-To access the report, simply load the file `BepInEx/LogOutput.log` in the text-editor of your choice, and search for
-"PLUGIN DOCTOR REPORT" (with Ctrl+F where available). You can also see it printed in the console window which opens when you start the game, if you have it enabled on a compatible operating system.
-
-If the report advises you to consult with the developer of the plugin, you should go to wherever you downloaded the plugin from and find a means to contact them there, e.g. the posts or bugs tab on Nexus, the issues or discussions page on GitHub, etc. Failing that you can reach out to the wider modding community (see below).
-
-If the report advises you to consult with the modding community, I recommend the [Subnautica Modding Community discord server](https://discord.gg/UpWuWwq). Head to the `#help-and-support` channel, describe the problem you need help with, and upload your full log file (found at `BepInEx/LogOutput.log`) for the people there to have a look over. Make sure to be patient and polite, as these people are volunteering their free time to help you!
+At the moment, the best you can do is reach out to the wider modding community for help. I recommend the [Subnautica Modding Community discord server](https://discord.gg/UpWuWwq). Head to the `#help-and-support` channel, describe the problem you need help with, and upload your full log file (found at `BepInEx/LogOutput.log`) for the people there to have a look over. Make sure to be patient and polite, as these people are volunteering their free time to help you!
 
 ## What's with the weird console window that opens whenever I start the game with BepInEx installed?
 Old versions of the pack shipped with the console enabled by default, as an easy way for Windows users to determine whether BepInEx has been installed correctly.

@@ -45,7 +45,7 @@ If you're still having problems, see the below sections as appropriate:
    1. Click the button labelled `Reinstall` in the bar which appears at the bottom of the list.
    1. Click `Deploy Mods` at the top to ensure the mods have been deployed.
 
-Make sure to also check any notifications in the 🔔 icon at the top right. If any of them are telling you to do something, you should probably do what they say.
+Make sure to also check any notifications in the 🔔 icon at the top right of Vortex. If any of them are telling you to do something, you should probably do what they say.
 
 ## BepInEx loads, but none of my mods are working!
 

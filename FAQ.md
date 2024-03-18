@@ -83,18 +83,18 @@ QModManager ships with an old version of BepInEx, so installing QModManager on t
 
 Please ensure you have the [Subnautica Below Zero Support Vortex extension](https://www.nexusmods.com/site/mods/203) installed and that it is fully up-to-date, then reinstall BepInEx and all Subnautica: Below Zero mods.
 
-## On Steam, I see the console window briefly but it suddenly closes and mods don't work!
+## On Steam, my mods don't work at all, but BepInEx seems to be generating logs!
 
-**The TL;DR for this is to restart Steam and/or your PC until the problem goes away**. For details, read on:
-
-There is a rare bug that sometimes happens where Steam fails to inject the Steam DRM into the game. The game realises it is meant to have the Steam DRM there, so it relaunches itself to try to fix it. When it does this, it detaches BepInEx from the game process (which is why you see the console open and then close itself), and so BepInEx is now no longer running and neither are the mods.
-
-You can confirm if this is what is happening by navigating to the `BepInEx` folder and opening the file `LogOutput.log`. If you see these two lines, then you're having this issue:
+First, check the log file found at `BepInEx/LogOutput.log` for the following lines:
 
 ```
 [Warning: Unity Log] Missing Steam DRM
 [Warning: Unity Log] Couldn't initialize Steamworks
 ```
+
+If you see these lines, then the TL;DR fix is to restart Steam and/or your PC until the problem goes away. For details, read on:
+
+There is a rare bug that sometimes happens where Steam fails to inject the Steam DRM into the game. The game realises it is meant to have the Steam DRM there, so it relaunches itself to try to fix it. When it does this, it detaches BepInEx from the game process, and so BepInEx is now no longer running and neither are the mods.
 
 At this time, the only known fix for the issue is to restart Steam and/or your PC until the problem goes away. Most of the time you only need to restart once, but if you're unlucky it sometimes requires multiple reboots. The root cause of the issue seems to be a glitch between Steam and the game, and is out of our control.
 

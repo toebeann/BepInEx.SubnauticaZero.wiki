@@ -34,7 +34,7 @@ If you run into any unexpected issues while following this guide, join the [Subn
    
    ![image](https://github.com/toebeann/BepInEx.SubnauticaZero/assets/45315526/85674926-52ad-4f30-bd5e-dff9d9ebcde8)
 
-1. At this point, you should be done! Run the game and you should see the Mods tab in the Options menu.
+1. At this point, you should be done! Run the game and you should see the Mods tab in the Options menu, and it should contain a heading for QModManager.
    
    ![image](https://github.com/toebeann/BepInEx.SubnauticaZero/assets/45315526/3038e521-0afa-4578-abed-4fba6eedc553)
    

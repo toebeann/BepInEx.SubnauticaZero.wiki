@@ -28,9 +28,9 @@ Mods operate under the assumption that the game is in a specific state, has spec
 Pirated copies of games frequently break these assumptions, and therefore frequently break mods. If you're getting bugs when running a pirated copy of a game, the most likely solution is to run a legitimate copy of the game. No developer is going to want to help you until you try that first, because otherwise you're just wasting their time.
 
 However, you can try the following links:
-- [Easy tutorial video to get all mods working on pirate copies](https://youtu.be/i8ju_10NkGY?si=w7jjDDHX4hT3XrzN)
+- [Easy tutorial video to get all mods working on pirated copies](https://youtu.be/i8ju_10NkGY?si=w7jjDDHX4hT3XrzN)
 - [Detailed guide on how to mod pirated games](https://youtu.be/dQw4w9WgXcQ?si=tj-EV6VnMPtDtB6Z)
-- [The only legitimate solution to problems with pirate copies](https://isthereanydeal.com/game/subnautica-below-zero/info/)
+- [The _**only**_ legitimate solution to problems with pirated copies](https://isthereanydeal.com/game/subnautica-below-zero/info/)
 
 ## Nothing has changed in-game after I installed this!
 

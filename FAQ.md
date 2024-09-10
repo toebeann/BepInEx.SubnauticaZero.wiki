@@ -19,6 +19,19 @@ No.
 
 You can find some under the `Requirements` section of [the Description tab on the Nexus Mods mod page](https://www.nexusmods.com/subnauticabelowzero/mods/344?tab=description), under the heading `Mods requiring this file`.
 
+## I'm running a pirated copy of the game and something isn't working right!
+
+Tough luck. I won't be helping you with that. If you have problems running mods on a pirated copy of a game, 99% of the time it's the pirated copy that's the problem, not the mods.
+
+Mods operate under the assumption that the game is in a specific state, has specific code which does specific things that they can rely on. If these assumptions are proven false, then their mod is not going to be able to function correctly.
+
+Pirated copies of games frequently break these assumptions, and therefore frequently break mods. If you're getting bugs when running a pirated copy of a game, the most likely solution is to run a legitimate copy of the game. No developer is going to want to help you until you try that first, because otherwise you're just wasting their time.
+
+However, you can try the following links:
+- [Easy tutorial video to get all mods working on pirate copies](https://youtu.be/i8ju_10NkGY?si=w7jjDDHX4hT3XrzN)
+- [Detailed guide on how to mod pirated games](https://youtu.be/dQw4w9WgXcQ?si=tj-EV6VnMPtDtB6Z)
+- [The only legitimate solution to problems with pirate copies](https://isthereanydeal.com/game/subnautica-below-zero/info/)
+
 ## Nothing has changed in-game after I installed this!
 
 **This pack doesn't make any noticeable changes in-game by itself**. This pack simply loads BepInEx plugins and patchers, and it is up to _them_ to make changes to your game!
@@ -96,12 +109,6 @@ Some users have reported inconsistent ability to access the in-game Steam overla
 ## I installed QModManager after this and now some of my BepInEx plugins stopped working!
 
 QModManager ships with an old version of BepInEx, so installing QModManager on top of it will downgrade your BepInEx version, but some BepInEx plugins require the latest BepInEx version to function. Simply reinstall BepInEx to fix this issue.
-
-## I'm running a pirated copy of the game and it doesn't work with BepInEx installed!
-
-Tough luck. We won't be helping you with that. If you have problems running mods on a pirated copy of a game... the pirated copy is the problem, not the mods.
-
-Mods operate under the assumption that the game is in a specific state, has specific code which does specific things that they can rely on. If these assumptions are proven false, then their mod is not going to be able to function correctly. Pirated copies of games frequently break these assumptions, and therefore frequently break mods. If you're getting bugs when running a pirated copy of a game, the most likely solution is to run a legitimate copy of the game. No developer is going to help you until you try that first, because otherwise you're just wasting their time.
 
 ## I have a problem that isn't described above!
 
